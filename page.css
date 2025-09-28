@@ -1,0 +1,663 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+body {
+    min-height: 200vh;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+
+
+/* header start */
+header {
+    width: 100%;
+    height: 600px;
+    background-color: rgba(250, 247, 247, 0.75);
+
+}
+
+#page1 {
+    width: 100%;
+    height: 530px;
+    background-color: blue;
+    background: url("pageimgs/281072.jpg");
+    background-size: 1060px;
+    background-position: center;
+
+}
+
+nav {
+    width: 100%;
+    height: 70px;
+    border: solid 1px black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: black;
+    position: sticky;
+    top: 0px;
+
+}
+
+
+.pagenav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.pagenav li a {
+    text-decoration: none;
+    color: #0CA9CE;
+    font-family: Ubuntu;
+}
+
+.pagenav li a:hover {
+    text-decoration: underline;
+}
+
+.searchnav {
+    font-size: 20px;
+    color: #0CA9CE;
+
+
+}
+
+/* header end */
+
+/* main start */
+main {
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+    background-color: rgba(250, 247, 247, 0.75);
+
+
+}
+
+section {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* ueunler start */
+.urun1 {
+    width: 300px;
+    height: 500px;
+    border-radius: 8px;
+
+}
+
+
+.urun1 :hover {
+
+    cursor: pointer;
+}
+
+.urunimg {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/nike-air-max-270-erkek-sneaker-ayakkabi-ah8050-100-91575-37-B.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+
+}
+
+.urunimg:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+.urun1 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun1 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun1 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.urun1 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urun 2  */
+
+.urun2 {
+    width: 300px;
+    height: 500px;
+    border: solid 1px white;
+    border-radius: 8px;
+
+}
+
+.urun2 :hover {
+    cursor: pointer;
+}
+
+.urunimg2 {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/NIKE+P-6000+SE.avif);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.urunimg2:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+
+.urun2 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun2 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun2 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.urun2 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urun 3 */
+.urun3 {
+    width: 300px;
+    height: 500px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.urun3 :hover {
+    cursor: pointer;
+}
+
+.urunimg3 {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/AIR+MONARCH+IV.avif);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.urunimg3:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+
+.urun3 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun3 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun3 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+
+}
+
+.urun3 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urun 4 */
+
+.urun4 {
+    width: 300px;
+    height: 500px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.urun4 :hover {
+    cursor: pointer;
+}
+
+.urunimg4 {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/nike-court-vision-lo-nn-erkek-sneaker-ayakkabi-dh2987-001-76105-50-B.webp);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.urunimg4:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+
+.urun4 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun4 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun4 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.urun4 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urun 5 */
+
+.urun5 {
+    width: 300px;
+    height: 500px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.urun5 :hover {
+    cursor: pointer;
+}
+
+.urunimg5 {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/NIKE+PEGASUS+PREMIUM.avif);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.urunimg5:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+
+.urun5 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun5 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun5 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.urun5 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urun 6 */
+
+.urun6 {
+    width: 300px;
+    height: 500px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.urun6 :hover {
+    cursor: pointer;
+}
+
+.urunimg6 {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/AIR+JORDAN+1+RETRO+LOW+NS.avif);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.urunimg6:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+
+.urun6 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun6 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun6 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.urun6 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urun 7 */
+
+.urun7 {
+    width: 300px;
+    height: 500px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.urun7 :hover {
+    cursor: pointer;
+}
+
+.urunimg7 {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/AIR+FORCE+1+LUXE.avif);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.urunimg7:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+.urun7 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun7 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun7 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.urun7 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urun 8 */
+
+.urun8 {
+    width: 300px;
+    height: 500px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.urun8 :hover {
+    cursor: pointer;
+}
+
+.urunimg8 {
+    width: 300px;
+    height: 300px;
+    background-image: url(pageimgs/NIKE+JUNIPER+TRAIL+3.avif);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 8px 0px 0px;
+
+}
+
+.urunimg8:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.begen {
+    font-size: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.begen i:hover {
+    font-size: 30px;
+    color: red;
+}
+
+.urun8 h3 {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+
+}
+
+.urun8 p {
+    font-family: Montserrat;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+
+.urun8 button {
+    position: relative;
+    top: 80px;
+    padding: 10px 80px 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.urun8 button:hover {
+    background-color: #0CA9CE;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+
+/* urunler end */
+
+/* main end */

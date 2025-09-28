@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+
+
+/* header start */
+header {
+    width: 100%;
+    height: 70px;
+    border: solid 1px black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: black;
+}
+
+
+.pagenav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.pagenav li a {
+    text-decoration: none;
+    color: #0CA9CE;
+    font-family: Ubuntu;
+}
+
+.pagenav li a:hover {
+    text-decoration: underline;
+}
+
+.searchnav {
+    font-size: 20px;
+    color: #0CA9CE;
+    
+
+}
+
+/* header end */
+
+
+/* main start */
+main {
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    background-color: black;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* nike degisimler start */
+.nike {
+    position: absolute;
+    right: 130px;
+    top: 100px;
+}
+
+.nike img {
+    width: 650px;
+    height: auto;
+
+}
+
+.nike2 {
+    position: absolute;
+    right: 130px;
+    top: 60px;
+}
+
+.nike2 img {
+    width: 600px;
+    height: auto;
+
+}
+
+.nike3 {
+    position: absolute;
+    right: 150px;
+    top: 50px;
+}
+
+.nike3 img {
+    width: 600px;
+    height: auto;
+
+}
+
+.nike4 {
+    position: absolute;
+    right: 150px;
+    top: 50px;
+}
+
+.nike4 img {
+    width: 600px;
+    height: auto;
+
+}
+
+.nike5 {
+    position: absolute;
+    right: 150px;
+    top: 70px;
+}
+
+.nike5 img {
+    width: 600px;
+    height: auto;
+
+}
+
+/* nike degisimler end */
+
+
+.suname h1 {
+    font-size: 60px;
+    margin-left: 100px;
+    margin-top: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 0;
+    color: white;
+}
+
+.psuname p {
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 220px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 0;
+    color: white;
+
+}
+
+.yuv1 img {
+    width: 500px;
+    height: auto;
+    margin-top: 40px;
+    position: absolute;
+    bottom: 0;
+}
+
+.yuv2 img {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.yuv3 img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+/* main end */
+
+/* button start */
+
+.nikeseri {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    justify-content: center;
+    bottom: 0;
+    margin: 40px;
+}
+
+.nikeseri :hover {
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+/* button end */
